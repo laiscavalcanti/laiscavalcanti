@@ -20,4 +20,4 @@ Gosto de levar o design até o código: além de desenhar interfaces, também tr
 
 ### 📫 Onde me encontrar
 
-- Portfólio: [portfolio-lais.vercel.app](https://portfolio-lais.vercel.app)
+- Portfólio: [uxlais.vercel.app](https://uxlais.vercel.app)
